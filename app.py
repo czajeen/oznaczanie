@@ -12,7 +12,7 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-st.set_page_config(page_title="Analiza treningu kolarskiego", page_icon="🚴", layout="wide")
+st.set_page_config(page_title="Analiza treningu kolarskiego", page_icon="", layout="wide")
 
 STRONY = Path(__file__).resolve().parent / "strony"
 nav = st.navigation([
