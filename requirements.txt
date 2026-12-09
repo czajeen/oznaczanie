@@ -1,0 +1,9 @@
+streamlit>=1.40
+plotly>=5.24  # wypełnienie gradientem (fillgradient)
+pandas>=2.0
+numpy>=1.24
+garmin-fit-sdk>=21.0  # odczyt plików FIT
+fit-tool>=0.9  # zapis treningu na licznik (FIT)
+scipy>=1.10  # dopasowanie przejazdu do trasy GPX
+# tylko do testów:
+pytest>=7

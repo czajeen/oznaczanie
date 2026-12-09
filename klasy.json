@@ -1,0 +1,5 @@
+{
+  "opis": "Klasy i FTP zgodne z „Instrukcją oznaczania treningów” (wersja z 4.11.2026). Nie zmieniaj listy w trakcie oznaczania – oznaczenia z różnych treningów przestaną być porównywalne.",
+  "klasy": ["rozgrzewka", "jazda spokojna", "tempo", "wysiłek intensywny", "regeneracja"],
+  "ftp_domyslne": 200
+}

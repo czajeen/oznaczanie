@@ -1,0 +1,12 @@
+# środowisko i pliki tymczasowe
+.venv/
+__pycache__/
+.pytest_cache/
+# dane treningowe i oznaczenia zostają na komputerze (dane osobowe, zgoda kolegi tylko na pracę)
+dane/*
+!dane/.gitkeep
+oznaczenia/*
+!oznaczenia/.gitkeep
+eksport/
+wyniki*/
+.streamlit/cache/

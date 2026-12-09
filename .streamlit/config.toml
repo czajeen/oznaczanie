@@ -1,0 +1,3 @@
+[server]
+# archiwum konta ze Stravy potrafi mieć kilkaset MB
+maxUploadSize = 1000
