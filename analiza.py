@@ -72,6 +72,19 @@ def _import_strava_archive(zf: zipfile.ZipFile, members: list[str], dest: Path) 
     return saved
 
 
+def add_examples(src: Path, dest: Path) -> list[str]:
+    """Kopiuje przykładowe treningi (przyklady/treningi) do folderu z treningami i dopisuje ich nazwy."""
+    dest.mkdir(parents=True, exist_ok=True)
+    names = load_names(dest)
+    names.update(load_names(src))
+    copied = []
+    for f in sorted(src.glob("*.csv")):
+        (dest / f.name).write_bytes(f.read_bytes())
+        copied.append(f.name)
+    (dest / NAMES_FILE).write_text(json.dumps(names, ensure_ascii=False, indent=1), encoding="utf-8")
+    return copied
+
+
 def load_names(folder: Path) -> dict:
     p = folder / NAMES_FILE
     if p.exists():

@@ -51,6 +51,12 @@ with st.sidebar:
             st.session_state[key] = True
             st.toast(f"Dodano {len(saved)} plik(ów) z {up.name}")
 
+    if st.button("Wczytaj przykładowe treningi", width="stretch",
+                 help="Dwa treningi na trenażerze: mój (FTP ok. 200 W) i kolegi (FTP 259 W, zanonimizowany – "
+                      "bez GPS i godziny). Pliki CSV z folderu przyklady/treningi."):
+        added = analiza.add_examples(ROOT / "przyklady" / "treningi", DATA_DIR)
+        st.toast(f"Dodano przykładowe treningi: {len(added)}")
+
     st.subheader("Kolarz")
     ftp = st.number_input("FTP [W]", 80, 500, 259, 1)
     mass = st.number_input("Waga [kg]", 35.0, 150.0, 60.0, 0.5)
@@ -60,7 +66,8 @@ with st.sidebar:
 files = ride_files()
 if not files:
     st.title("Analiza treningu")
-    st.info("Dodaj treningi w panelu po lewej: pojedyncze pliki albo całe archiwum ze Stravy. "
+    st.info("Dodaj treningi w panelu po lewej: pojedyncze pliki albo całe archiwum ze Stravy – albo kliknij "
+            "„Wczytaj przykładowe treningi”. "
             f"Pliki zapisują się w folderze `{DATA_DIR}`.")
     st.stop()
 

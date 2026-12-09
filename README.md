@@ -199,6 +199,14 @@ Ustawienia: FTP, waga i tętno maksymalne (0 = najwyższe zarejestrowane).
 Wyniki dla każdego pliku są zapisywane w pamięci podręcznej Streamlit, więc duże archiwum liczy się tylko za pierwszym razem
 (dla 180 jazd ok. 2–3 minuty). Trenażer jest rozpoznawany z pliku FIT (jazda wirtualna / w pomieszczeniu) albo z typu jazdy w archiwum Stravy.
 
+### Przykładowe treningi
+
+Przycisk **„Wczytaj przykładowe treningi”** w panelu „Analizy treningu” kopiuje do `dane/` dwie jazdy z folderu `przyklady/treningi`:
+- `moj_trening_trenazer.csv`: mój trening na trenażerze, 58 min, FTP ok. 200 W,
+- `kolega_trening_trenazer.csv`: interwały kolegi na trenażerze, 50 min, FTP 259 W. Dane są zanonimizowane: CSV bez współrzędnych GPS, godzina startu zastąpiona 18:00, bez nazwy z Stravy.
+
+Obie jazdy mają tylko kolumny czas, moc, kadencja, tętno, prędkość, dystans i wysokość. Strona ma jedno pole FTP, więc przy mojej jeździe warto ustawić 200 W, a przy jeździe kolegi 259 W.
+
 ## Plan treningowy
 
 Strona **Plan treningowy** łączy planer trasy z analizą treningu. Podajesz trasę, czas docelowy i datę startu, a strona:

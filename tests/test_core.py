@@ -221,3 +221,15 @@ def test_adapt_plan():
     assert (R2["status"] == "przeniesiony").sum() == 1               # pominięty przeniesiony w tym tygodniu
     assert A.adapt_from == today + dt.timedelta(days=1)
     assert any("Test FTP" in t for _, t in A.log)
+
+
+def test_przykladowe_treningi(tmp_path):
+    import analiza
+    added = analiza.add_examples(ROOT / "przyklady" / "treningi", tmp_path)
+    assert len(added) == 2
+    names = analiza.load_names(tmp_path)
+    for f in added:
+        act = load_activity(tmp_path / f)
+        assert not (act.has("lat") and act.data["lat"].notna().any())   # bez GPS
+        s = analiza.summarize(act, 230, 190, names[f]["nazwa"], True)
+        assert s.np > 100 and s.czas_s > 2400

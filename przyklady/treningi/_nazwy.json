@@ -1,0 +1,10 @@
+{
+ "moj_trening_trenazer.csv": {
+  "nazwa": "Mój trening na trenażerze (przykład)",
+  "typ": "VirtualRide"
+ },
+ "kolega_trening_trenazer.csv": {
+  "nazwa": "Kolega – interwały na trenażerze (przykład, zanonimizowany)",
+  "typ": "VirtualRide"
+ }
+}

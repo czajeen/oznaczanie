@@ -16,9 +16,9 @@ st.set_page_config(page_title="Analiza treningu kolarskiego", page_icon="🚴", 
 
 STRONY = Path(__file__).resolve().parent / "strony"
 nav = st.navigation([
-    st.Page(STRONY / "plan_trasy.py", title="Plan trasy", icon="", default=True),
-    st.Page(STRONY / "porownanie.py", title="Porównanie z planem", icon=""),
-    st.Page(STRONY / "analiza.py", title="Analiza treningu", icon=""),
-    st.Page(STRONY / "plan_treningowy.py", title="Plan treningowy", icon=""),
+    st.Page(STRONY / "plan_trasy.py", title="Plan trasy", icon="🗺️", default=True),
+    st.Page(STRONY / "porownanie.py", title="Porównanie z planem", icon="📏"),
+    st.Page(STRONY / "analiza.py", title="Analiza treningu", icon="📊"),
+    st.Page(STRONY / "plan_treningowy.py", title="Plan treningowy", icon="📅"),
 ])
 nav.run()
